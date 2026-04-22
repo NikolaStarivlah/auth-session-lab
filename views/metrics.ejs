@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Security Metrics</title>
+</head>
+<body>
+
+<h1>Authentication Security Metrics</h1>
+<a href="/logs">View Logs</a>
+<br><br>
+<a href="/">Back</a>
+<ul>
+<li>Successful Logins: <%= success %></li>
+<li>Failed Logins: <%= failed %></li>
+<li>Rate Limit Blocks: <%= blocked %></li>
+<li>Lockouts Triggered: <%= lockouts %></li>
+<li>Most Targeted User: <%= topUser %> (<%= topCount %> attempts)</li>
+</ul>
+
+<a href="/">Back</a>
+
+</body>
+</html>
